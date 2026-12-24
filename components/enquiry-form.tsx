@@ -123,12 +123,17 @@ function EnquirySuccess({ onClose }: { onClose: () => void }) {
       <button ref={closeRef} type="button" onClick={() => dialogRef.current?.close()} aria-label="Close success message" className="absolute right-3 top-3 inline-flex h-11 w-11 items-center justify-center rounded-sm text-charcoal transition hover:bg-surface">
         <X className="h-5 w-5" aria-hidden="true" />
       </button>
-      <div className="enquiry-success-icon mx-auto flex h-24 w-24 items-center justify-center rounded-full bg-gold text-brand-dark" aria-hidden="true">
+      <div className="enquiry-success-icon relative mx-auto flex h-24 w-24 items-center justify-center rounded-full bg-gold text-brand-dark" aria-hidden="true">
         <svg viewBox="0 0 96 96" className="h-24 w-24" fill="none">
-          <circle className="enquiry-success-circle" cx="48" cy="48" r="42" transform="rotate(-90 48 48)" stroke="currentColor" strokeWidth="2" pathLength="100" />
+          <circle cx="48" cy="48" r="44" stroke="var(--surface)" strokeWidth="2" />
           <path className="enquiry-success-check" d="m29 49 13 13 26-29" stroke="currentColor" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" pathLength="100" />
-          <circle className="enquiry-success-ring" cx="48" cy="48" r="46" stroke="currentColor" strokeWidth="2" strokeLinecap="round" pathLength="100" />
         </svg>
+        <div className="enquiry-success-orbit">
+          <svg viewBox="0 0 96 96" className="h-full w-full" fill="none">
+            <path d="M 48 4 A 44 44 0 0 1 92 48" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+            <circle className="enquiry-success-dot" cx="92" cy="48" r="3" fill="var(--primary)" />
+          </svg>
+        </div>
       </div>
       <h2 id={titleId} className="mt-6 text-2xl font-semibold leading-tight">Enquiry Submitted Successfully!</h2>
       <p id={descriptionId} className="mt-4 text-base leading-7 text-charcoal/85">Thank you for reaching out to Matrix Intertech. Our team will get in touch with you shortly.</p>
