@@ -22,7 +22,7 @@ export function EnquiriesClient({ enquiries }: EnquiriesClientProps) {
   return (
     <div className="mt-8 overflow-x-auto bg-white">
       <table className="w-full min-w-[850px] text-left text-sm">
-        <thead className="border-b border-charcoal/10 text-charcoal/55">
+        <thead className="border-b border-accent bg-surface text-charcoal">
           <tr>
             <th className="p-4">Contact</th>
             <th className="p-4">Project</th>
@@ -34,30 +34,30 @@ export function EnquiriesClient({ enquiries }: EnquiriesClientProps) {
         </thead>
         <tbody>
           {enquiries.map((item) => (
-            <tr key={item.id} className="border-b border-charcoal/8 align-top">
+            <tr key={item.id} className="border-b border-accent/50 align-top">
               <td className="p-4 font-semibold">
                 {item.name}
-                <span className="mt-1 block font-normal text-charcoal/60">
+                <span className="mt-1 block font-normal text-charcoal/85">
                   {item.email}
                   <br />
                   {item.phone || "No phone"}
                 </span>
               </td>
               <td className="p-4">{item.projectType || "General"}</td>
-              <td className="max-w-sm p-4 text-charcoal/70">
+              <td className="max-w-sm p-4 text-charcoal/85">
                 <details>
                   <summary className="cursor-pointer line-clamp-2">{item.message}</summary>
                   <p className="mt-3 whitespace-pre-wrap">{item.message}</p>
                 </details>
               </td>
-              <td className="p-4 text-charcoal/60">{item.createdAt}</td>
+              <td className="p-4 text-charcoal/85">{item.createdAt}</td>
               <td className="p-4">
                 <form action={updateEnquiryStatus}>
                   <input type="hidden" name="id" value={item.id} />
                   <select
                     name="status"
                     defaultValue={item.status}
-                    className="border border-charcoal/15 bg-warm px-2 py-1.5"
+                    className="border border-brand-dark/65 bg-warm px-2 py-1.5"
                     onChange={(event) => event.currentTarget.form?.requestSubmit()}
                   >
                     <option value="new">New</option>
@@ -67,13 +67,13 @@ export function EnquiriesClient({ enquiries }: EnquiriesClientProps) {
                 </form>
               </td>
               <td className="p-4">
-                <Link href={`/dashboard/enquiries/${item.id}`} className="inline-flex border border-charcoal/15 bg-white px-3 py-2 text-sm font-semibold text-charcoal hover:border-bronze hover:text-bronze">View details</Link>
+                <Link href={`/dashboard/enquiries/${item.id}`} className="inline-flex border border-charcoal/15 bg-surface px-3 py-2 text-sm font-semibold text-charcoal hover:border-bronze hover:text-bronze">View details</Link>
               </td>
             </tr>
           ))}
         </tbody>
       </table>
-      {enquiries.length === 0 ? <p className="p-6 text-charcoal/60">No enquiries yet.</p> : null}
+      {enquiries.length === 0 ? <p className="p-6 text-charcoal/85">No enquiries yet.</p> : null}
     </div>
   );
 }

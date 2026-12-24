@@ -81,7 +81,7 @@ export function AboutPage({ seoPath = "/who-we-are" }: { seoPath?: "/who-we-are"
                 <SectionReveal key={item.label} delay={index * 0.05}>
                   <div className="border border-charcoal/10 bg-white p-6">
                     <p className="text-3xl font-semibold text-bronze">{item.value}</p>
-                    <p className="mt-2 text-sm font-semibold text-charcoal/64">{item.label}</p>
+                    <p className="mt-2 text-sm font-semibold text-charcoal/85">{item.label}</p>
                   </div>
                 </SectionReveal>
               ))}
@@ -91,7 +91,7 @@ export function AboutPage({ seoPath = "/who-we-are" }: { seoPath?: "/who-we-are"
         </div>
       </section>
 
-      <section className="bg-white px-5 py-16 sm:px-6 sm:py-20">
+      <section className="bg-surface px-5 py-16 sm:px-6 sm:py-20">
         <div className="mx-auto grid max-w-[92rem] gap-10 lg:grid-cols-[.85fr_1.15fr]">
           <SectionHeader
             eyebrow="What we do"
@@ -104,7 +104,7 @@ export function AboutPage({ seoPath = "/who-we-are" }: { seoPath?: "/who-we-are"
                 <Link href={service.href} className="group block h-full border border-charcoal/10 bg-warm p-6 transition hover:-translate-y-0.5 hover:border-bronze/40 hover:bg-white">
                   <p className="text-[13px] font-semibold uppercase tracking-[0.16em] text-bronze-ink">{String(index + 1).padStart(2, "0")}</p>
                   <h3 className="mt-4 text-2xl font-semibold">{service.title}</h3>
-                  <p className="mt-3 text-base leading-7 text-charcoal/66">{service.summary}</p>
+                  <p className="mt-3 text-base leading-7 text-charcoal/85">{service.summary}</p>
                   <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-charcoal group-hover:text-bronze">Explore service <ArrowRight className="h-4 w-4" /></span>
                 </Link>
               </SectionReveal>
@@ -113,7 +113,7 @@ export function AboutPage({ seoPath = "/who-we-are" }: { seoPath?: "/who-we-are"
         </div>
       </section>
 
-      <section className="bg-charcoal px-5 py-16 text-white sm:px-6 sm:py-20">
+      <section className="bg-brand-dark px-5 py-16 text-white sm:px-6 sm:py-20">
         <div className="mx-auto grid max-w-[92rem] gap-12 lg:grid-cols-[1fr_1fr] lg:items-start">
           <div>
             <SectionHeader
@@ -126,7 +126,7 @@ export function AboutPage({ seoPath = "/who-we-are" }: { seoPath?: "/who-we-are"
               {deliverySteps.map((step, index) => (
                 <SectionReveal key={step} delay={index * 0.04} className="flex gap-4 border-t border-white/12 pt-4">
                   <span className="text-lg font-semibold text-gold">{String(index + 1).padStart(2, "0")}</span>
-                  <p className="text-base leading-7 text-white/72">{step}</p>
+                  <p className="text-base leading-7 text-white/85">{step}</p>
                 </SectionReveal>
               ))}
             </div>
@@ -137,7 +137,7 @@ export function AboutPage({ seoPath = "/who-we-are" }: { seoPath?: "/who-we-are"
                 <div className="h-full border border-white/12 bg-white/6 p-6">
                   <Icon className="h-7 w-7 text-gold" />
                   <h3 className="mt-5 text-xl font-semibold">{title}</h3>
-                  <p className="mt-3 text-base leading-7 text-white/68">{text}</p>
+                  <p className="mt-3 text-base leading-7 text-white/85">{text}</p>
                 </div>
               </SectionReveal>
             ))}
@@ -154,7 +154,7 @@ export function AboutPage({ seoPath = "/who-we-are" }: { seoPath?: "/who-we-are"
                 <SectionReveal key={sector} delay={index * 0.035}>
                   <div className="flex h-full items-center gap-3 border border-charcoal/10 bg-white p-4">
                     <CheckCircle2 className="h-5 w-5 shrink-0 text-bronze" />
-                    <span className="text-sm font-semibold text-charcoal/78">{sector}</span>
+                    <span className="text-sm font-semibold text-charcoal/85">{sector}</span>
                   </div>
                 </SectionReveal>
               ))}
@@ -163,7 +163,7 @@ export function AboutPage({ seoPath = "/who-we-are" }: { seoPath?: "/who-we-are"
         </div>
       </section>
 
-      <section className="bg-white px-5 py-16 sm:px-6 sm:py-20">
+      <section className="bg-surface px-5 py-16 sm:px-6 sm:py-20">
         <div className="mx-auto grid max-w-[92rem] gap-12 lg:grid-cols-[1fr_.9fr] lg:items-center">
           <div>
             <SectionHeader eyebrow="What makes us special" title="Experienced people, current technology and delivery ownership." text="Matrix combines professional project conduct with a team of specialists who understand design, detailing, site realities and client communication. The result is a smoother path from imagination to completed space." />
@@ -178,10 +178,10 @@ export function AboutPage({ seoPath = "/who-we-are" }: { seoPath?: "/who-we-are"
               ))}
             </div>
           </div>
-          <div className="border border-charcoal/10 bg-charcoal p-7 text-white sm:p-9">
+          <div className="border border-charcoal/10 bg-brand-dark p-7 text-white sm:p-9">
             <p className="text-[13px] font-semibold uppercase tracking-[0.16em] text-gold">Company profile</p>
             <h3 className="mt-4 text-3xl font-semibold leading-tight">Interior designing, architecture and turnkey projects.</h3>
-            <div className="mt-7 grid gap-5 text-base leading-7 text-white/72">
+            <div className="mt-7 grid gap-5 text-base leading-7 text-white/85">
               <p><span className="font-semibold text-white">Office:</span> {contact.address}</p>
               <p><span className="font-semibold text-white">Phone:</span> {contact.phone}</p>
               <p><span className="font-semibold text-white">Email:</span> Sales@matrixonline.in</p>
@@ -191,7 +191,7 @@ export function AboutPage({ seoPath = "/who-we-are" }: { seoPath?: "/who-we-are"
         </div>
       </section>
 
-      <section className="bg-charcoal px-5 py-16 text-white sm:px-6 sm:py-20">
+      <section className="bg-brand-dark px-5 py-16 text-white sm:px-6 sm:py-20">
         <div className="mx-auto max-w-[92rem]">
           <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
             <SectionHeader
@@ -209,15 +209,15 @@ export function AboutPage({ seoPath = "/who-we-are" }: { seoPath?: "/who-we-are"
                     <span className="inline-flex h-12 w-12 items-center justify-center rounded-sm bg-gold text-charcoal">
                       <FileText className="h-6 w-6" aria-hidden="true" />
                     </span>
-                    <span className="text-xs font-semibold uppercase tracking-[0.16em] text-white/50">{item.type}</span>
+                    <span className="text-xs font-semibold uppercase tracking-[0.16em] text-white/85">{item.type}</span>
                   </div>
                   <h3 className="mt-6 text-xl font-semibold leading-tight">{item.title}</h3>
-                  <p className="mt-3 flex-1 text-base leading-7 text-white/68">{item.description}</p>
+                  <p className="mt-3 flex-1 text-base leading-7 text-white/85">{item.description}</p>
                   <div className="mt-6 flex flex-wrap gap-3">
                     <a href={item.file} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-sm border border-white/18 px-3 py-2 text-sm font-semibold text-white transition hover:border-gold hover:text-gold">
                       View PDF <ExternalLink className="h-4 w-4" aria-hidden="true" />
                     </a>
-                    <a href={item.file} download className="inline-flex items-center gap-2 rounded-sm bg-gold px-3 py-2 text-sm font-semibold text-charcoal transition hover:bg-white">
+                    <a href={item.file} download className="inline-flex items-center gap-2 rounded-sm bg-primary px-3 py-2 text-sm font-semibold text-white transition hover:bg-primary-hover">
                       Download <Download className="h-4 w-4" aria-hidden="true" />
                     </a>
                   </div>
@@ -237,7 +237,7 @@ export function AboutPage({ seoPath = "/who-we-are" }: { seoPath?: "/who-we-are"
                 <div className="h-full border border-charcoal/10 bg-white p-6">
                   <p className="text-[13px] font-semibold uppercase tracking-[0.16em] text-bronze">0{index + 1}</p>
                   <h3 className="mt-4 text-2xl font-semibold">{project.title}</h3>
-                  <p className="mt-3 text-base leading-7 text-charcoal/66">{project.text}</p>
+                  <p className="mt-3 text-base leading-7 text-charcoal/85">{project.text}</p>
                 </div>
               </SectionReveal>
             ))}

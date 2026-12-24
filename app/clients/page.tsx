@@ -16,7 +16,7 @@ export default function Page() {
   return (
     <PageShell seoPath="/clients">
       <PageHero eyebrow="Our clients" title="Trusted by leading brands across India." text="Matrix Intertech has delivered interior, fit-out and turnkey execution work for organizations across banking, aviation, media, retail, infrastructure, hospitality and corporate sectors." image="/images/matrix/projects-office.webp" />
-      <section className="bg-white px-5 py-16 sm:px-6 sm:py-20">
+      <section className="bg-surface px-5 py-16 sm:px-6 sm:py-20">
         <div className="mx-auto grid max-w-[92rem] gap-10 lg:grid-cols-[.9fr_1.1fr]">
           <SectionHeader eyebrow="Client portfolio" title="A track record shaped by demanding project environments." text="From customer-facing locations to operational workplaces, Matrix brings a single accountable team for design coordination, site execution and handover readiness." />
           <div className="grid gap-4 sm:grid-cols-3">
@@ -25,7 +25,7 @@ export default function Page() {
                 <div className="h-full border border-charcoal/10 bg-warm p-6">
                   <Icon className="h-7 w-7 text-bronze" />
                   <h3 className="mt-5 text-xl font-semibold">{title}</h3>
-                  <p className="mt-3 text-base leading-7 text-charcoal/66">{text}</p>
+                  <p className="mt-3 text-base leading-7 text-charcoal/85">{text}</p>
                 </div>
               </SectionReveal>
             ))}
@@ -33,9 +33,9 @@ export default function Page() {
         </div>
       </section>
       <PreviousClients title="Client associations across industries." />
-      <section className="bg-white px-5 py-16 sm:px-6 sm:py-20">
+      <section className="bg-surface px-5 py-16 sm:px-6 sm:py-20">
         <div className="mx-auto max-w-[92rem]">
-          <Link href="/contact-us/" className="inline-flex items-center gap-2 rounded-sm bg-charcoal px-5 py-3 text-sm font-semibold text-white transition hover:bg-bronze">Discuss a project <ArrowRight className="h-4 w-4" /></Link>
+          <Link href="/contact-us/" className="inline-flex items-center gap-2 rounded-sm bg-primary px-5 py-3 text-sm font-semibold text-white transition hover:bg-primary-hover">Discuss a project <ArrowRight className="h-4 w-4" /></Link>
         </div>
       </section>
       <EnquiryCTA />

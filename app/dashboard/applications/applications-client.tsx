@@ -39,7 +39,7 @@ export function ApplicationsClient({ applications, roles, selectedRole }: Applic
           <select
             name="role"
             defaultValue={selectedRole}
-            className="ml-2 border border-charcoal/15 bg-white px-3 py-2"
+            className="ml-2 border border-brand-dark/65 bg-warm px-3 py-2"
             onChange={(event) => {
               const value = event.currentTarget.value;
               router.push(value ? `/dashboard/applications?role=${encodeURIComponent(value)}` : "/dashboard/applications");
@@ -56,7 +56,7 @@ export function ApplicationsClient({ applications, roles, selectedRole }: Applic
       </form>
       <div className="mt-6 overflow-x-auto bg-white">
         <table className="w-full min-w-[920px] text-left text-sm">
-          <thead className="border-b border-charcoal/10 text-charcoal/55">
+          <thead className="border-b border-accent bg-surface text-charcoal">
             <tr>
               <th className="p-4">Applicant</th>
               <th className="p-4">Role</th>
@@ -71,10 +71,10 @@ export function ApplicationsClient({ applications, roles, selectedRole }: Applic
             {applications.map((item) => {
               const link = item.portfolioOrResumeUrl || item.portfolioUrl || item.resumeUrl;
               return (
-                <tr key={item.id} className="border-b border-charcoal/8 align-top">
+                <tr key={item.id} className="border-b border-accent/50 align-top">
                   <td className="p-4 font-semibold">
                     {item.name}
-                    <span className="mt-1 block font-normal text-charcoal/60">
+                    <span className="mt-1 block font-normal text-charcoal/85">
                       {item.email || "Not provided"}
                       <br />
                       {item.phone || "Not provided"}
@@ -82,7 +82,7 @@ export function ApplicationsClient({ applications, roles, selectedRole }: Applic
                   </td>
                   <td className="p-4">{item.role}</td>
                   <td className="p-4">{item.experience || "Not provided"}</td>
-                  <td className="p-4 text-charcoal/70">
+                  <td className="p-4 text-charcoal/85">
                     {link ? <a href={link} target="_blank" rel="noreferrer" className="underline">Open link</a> : "Not provided"}
                   </td>
                   <td className="p-4">{formatDate(item.createdAt)}</td>
@@ -92,7 +92,7 @@ export function ApplicationsClient({ applications, roles, selectedRole }: Applic
                       <select
                         name="status"
                         defaultValue={item.status}
-                        className="border border-charcoal/15 bg-warm px-2 py-1.5"
+                        className="border border-brand-dark/65 bg-warm px-2 py-1.5"
                         onChange={(event) => event.currentTarget.form?.requestSubmit()}
                       >
                         <option value="new">New</option>
@@ -102,14 +102,14 @@ export function ApplicationsClient({ applications, roles, selectedRole }: Applic
                     </form>
                   </td>
                   <td className="p-4">
-                    <Link href={`/dashboard/applications/${item.id}`} className="inline-flex border border-charcoal/15 bg-white px-3 py-2 text-sm font-semibold text-charcoal hover:border-bronze hover:text-bronze">View details</Link>
+                    <Link href={`/dashboard/applications/${item.id}`} className="inline-flex border border-charcoal/15 bg-surface px-3 py-2 text-sm font-semibold text-charcoal hover:border-bronze hover:text-bronze">View details</Link>
                   </td>
                 </tr>
               );
             })}
           </tbody>
         </table>
-        {applications.length === 0 ? <p className="p-6 text-charcoal/60">No applications yet.</p> : null}
+        {applications.length === 0 ? <p className="p-6 text-charcoal/85">No applications yet.</p> : null}
       </div>
     </>
   );

@@ -39,7 +39,7 @@ export function ParallaxImage({ className = "", imgClassName = "", strength = 44
     }
   }
   return <>
-    <div className={`overflow-hidden bg-charcoal ${className.includes("absolute") ? className : `relative ${className}`}`} data-parallax={strength}>
+    <div className={`overflow-hidden bg-brand-dark ${className.includes("absolute") ? className : `relative ${className}`}`} data-parallax={strength}>
     <div className="parallax-layer absolute inset-0">
       <picture>
         {hero && <>

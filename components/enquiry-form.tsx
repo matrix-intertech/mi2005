@@ -26,7 +26,7 @@ export function EnquiryForm() {
   }
 
   return (
-    <form id="project-enquiry" action={submit} className="border border-charcoal/10 bg-white p-6 shadow-[0_30px_90px_rgba(16,24,32,.08)] sm:p-8">
+    <form id="project-enquiry" action={submit} className="border border-charcoal/10 bg-white p-6 shadow-[0_30px_90px_rgba(71,74,44,.08)] sm:p-8">
       <div>
         <p className="text-[13px] font-semibold uppercase tracking-[0.16em] text-bronze">Project enquiry</p>
         <h2 className="mt-3 text-3xl font-semibold text-charcoal">Tell us what you want to build.</h2>
@@ -42,7 +42,7 @@ export function EnquiryForm() {
         <textarea name="message" required rows={5} className="mt-2 w-full rounded-sm border border-charcoal/55 bg-warm px-4 py-3 text-base outline-none ring-bronze transition focus:ring-4" placeholder="Tell us about the site, location, timeline and scope." />
       </label>
       <input type="text" name="company" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
-      <button type="submit" disabled={status === "sending"} className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-sm bg-charcoal px-5 py-3 text-sm font-semibold text-white transition hover:bg-bronze disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto">
+      <button type="submit" disabled={status === "sending"} className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-sm bg-primary px-5 py-3 text-sm font-semibold text-white transition hover:bg-primary-hover disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto">
         {status === "sending" ? "Sending..." : "Send enquiry"} <Send className="h-4 w-4" />
       </button>
       {message ? <p className={`mt-4 text-sm font-medium ${status === "error" ? "text-red-700" : "text-emerald-700"}`} role={status === "error" ? "alert" : "status"} aria-live="polite">{message}</p> : null}

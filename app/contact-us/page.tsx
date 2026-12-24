@@ -28,7 +28,7 @@ export default function Page() {
 }
 
 function ContactCard({ icon, title, text }: { icon: React.ReactNode; title: string; text: string }) {
-  return <div className="flex gap-4 bg-white p-6 text-charcoal"><div className="mt-1 text-bronze">{icon}</div><div><h2 className="font-semibold">{title}</h2><p className="mt-1 text-charcoal/65">{text}</p></div></div>;
+  return <div className="flex gap-4 bg-white p-6 text-charcoal"><div className="mt-1 text-bronze">{icon}</div><div><h2 className="font-semibold">{title}</h2><p className="mt-1 text-charcoal/85">{text}</p></div></div>;
 }
 
 

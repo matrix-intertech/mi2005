@@ -41,8 +41,8 @@ export function CareerApplicationForm({ id, role, requiredFields }: CareerApplic
       <ApplicationInput name="portfolioOrResumeUrl" type="url" placeholder="Paste Google Drive, LinkedIn, portfolio, or resume URL" required={fields.portfolioOrResumeUrl} className="sm:col-span-2" label="Portfolio / Resume link" />
       <textarea name="message" required={fields.coverLetter} placeholder={`Cover letter${fields.coverLetter ? "" : " (optional)"} for ${role}`} rows={4} className="border border-charcoal/55 bg-warm px-3 py-2.5 text-sm sm:col-span-2" />
       <input name="company" className="hidden" tabIndex={-1} autoComplete="off" />
-      <button disabled={sending} className="w-fit bg-charcoal px-4 py-2.5 text-sm font-semibold text-white disabled:opacity-60">{sending ? "Sending..." : "Submit application"}</button>
-      {message ? <p className="self-center text-sm text-charcoal/70" role="status">{message}</p> : null}
+      <button disabled={sending} className="w-fit bg-primary px-4 py-2.5 text-sm font-semibold text-white disabled:opacity-60">{sending ? "Sending..." : "Submit application"}</button>
+      {message ? <p className="self-center text-sm text-charcoal/85" role="status">{message}</p> : null}
     </form>
   );
 }
@@ -51,7 +51,7 @@ function ApplicationInput({ name, placeholder, required, type = "text", classNam
   const displayPlaceholder = `${placeholder}${required ? " *" : ""}`;
   return (
     <label className={`block ${className}`}>
-      {label ? <span className="mb-1.5 block text-xs font-semibold uppercase tracking-[.12em] text-charcoal/55">{label}{required ? " *" : ""}</span> : null}
+      {label ? <span className="mb-1.5 block text-xs font-semibold uppercase tracking-[.12em] text-charcoal/85">{label}{required ? " *" : ""}</span> : null}
       <input name={name} type={type} required={required} placeholder={displayPlaceholder} className="w-full border border-charcoal/55 bg-warm px-3 py-2.5 text-sm" />
     </label>
   );

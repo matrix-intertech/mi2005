@@ -14,7 +14,7 @@ export function SeoContent({ path }: { path: RoutePath }) {
       <div className="mx-auto max-w-[92rem]">
         <h2 id="page-questions" className="text-3xl font-semibold sm:text-4xl">Common questions</h2>
         <div className="mt-8 grid gap-6 lg:grid-cols-2">{answers.map(({ question, answer }) => <div key={question} className="border-t border-charcoal/12 pt-5">
-          <h3 className="text-lg font-semibold">{question}</h3><p className="mt-3 max-w-3xl text-base leading-7 text-charcoal/68">{answer}</p>
+          <h3 className="text-lg font-semibold">{question}</h3><p className="mt-3 max-w-3xl text-base leading-7 text-charcoal/85">{answer}</p>
         </div>)}</div>
       </div>
     </section>}

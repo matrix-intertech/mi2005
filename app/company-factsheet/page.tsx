@@ -33,14 +33,14 @@ export default function Page() {
               <SectionReveal key={item.label} delay={index * 0.05}>
                 <div className="border border-charcoal/10 bg-white p-6">
                   <p className="text-3xl font-semibold text-bronze">{item.value}</p>
-                  <p className="mt-2 text-sm font-semibold text-charcoal/64">{item.label}</p>
+                  <p className="mt-2 text-sm font-semibold text-charcoal/85">{item.label}</p>
                 </div>
               </SectionReveal>
             ))}
           </div>
         </div>
       </section>
-      <section className="bg-white px-5 py-16 sm:px-6 sm:py-20">
+      <section className="bg-surface px-5 py-16 sm:px-6 sm:py-20">
         <div className="mx-auto grid max-w-[92rem] gap-10 lg:grid-cols-[.85fr_1.15fr]">
           <SectionHeader eyebrow="Capability summary" title="Interior, architecture and turnkey execution under one roof." text="Matrix supports clients with turnkey interiors, maintenance, space planning and site delivery across commercial, residential and institutional environments." />
           <div className="grid gap-4 sm:grid-cols-2">
@@ -49,25 +49,25 @@ export default function Page() {
                 <div className="h-full border border-charcoal/10 bg-warm p-6">
                   <Icon className="h-7 w-7 text-bronze" />
                   <h3 className="mt-5 text-xl font-semibold">{title}</h3>
-                  <p className="mt-3 text-base leading-7 text-charcoal/66">{text}</p>
+                  <p className="mt-3 text-base leading-7 text-charcoal/85">{text}</p>
                 </div>
               </SectionReveal>
             ))}
           </div>
         </div>
       </section>
-      <section className="bg-charcoal px-5 py-16 text-white sm:px-6 sm:py-20">
+      <section className="bg-brand-dark px-5 py-16 text-white sm:px-6 sm:py-20">
         <div className="mx-auto grid max-w-[92rem] gap-10 lg:grid-cols-[1fr_1fr]">
           <div>
             <SectionHeader eyebrow="Sectors" title="Built for varied project environments." text="Matrix works across banking, corporate offices, retail, aviation, hospitality, residential and commercial spaces." inverse />
             <div className="mt-8 grid gap-3 sm:grid-cols-2">
-              {sectors.map((sector) => <div key={sector} className="flex items-center gap-3 border border-white/12 bg-white/6 p-4"><CheckCircle2 className="h-5 w-5 text-gold" /><span className="text-sm font-semibold text-white/78">{sector}</span></div>)}
+              {sectors.map((sector) => <div key={sector} className="flex items-center gap-3 border border-white/12 bg-white/6 p-4"><CheckCircle2 className="h-5 w-5 text-gold" /><span className="text-sm font-semibold text-white/85">{sector}</span></div>)}
             </div>
           </div>
           <div className="border border-white/12 bg-white/6 p-7 sm:p-9">
             <MapPinned className="h-8 w-8 text-gold" />
             <h2 className="mt-5 text-3xl font-semibold">Company and contact details</h2>
-            <div className="mt-6 grid gap-4 text-base leading-7 text-white/72">
+            <div className="mt-6 grid gap-4 text-base leading-7 text-white/85">
               <p><span className="font-semibold text-white">Base:</span> Delhi / New Delhi</p>
               <p><span className="font-semibold text-white">Office:</span> {contact.address}</p>
               <p><span className="font-semibold text-white">Phone:</span> {contact.phone}</p>
@@ -87,8 +87,8 @@ export default function Page() {
             ].map(([title, file], index) => (
               <SectionReveal key={file} delay={index * 0.04}>
                 <a href={file} target="_blank" rel="noreferrer" className="flex h-full items-center gap-4 border border-charcoal/10 bg-white p-5 transition hover:-translate-y-0.5 hover:border-bronze/40">
-                  <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-sm bg-charcoal text-gold"><FileText className="h-5 w-5" aria-hidden="true" /></span>
-                  <span className="min-w-0 flex-1 text-sm font-semibold leading-6 text-charcoal/78">{title}</span>
+                  <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-sm bg-brand-dark text-gold"><FileText className="h-5 w-5" aria-hidden="true" /></span>
+                  <span className="min-w-0 flex-1 text-sm font-semibold leading-6 text-charcoal/85">{title}</span>
                   <ExternalLink className="h-4 w-4 shrink-0 text-bronze" aria-hidden="true" />
                 </a>
               </SectionReveal>

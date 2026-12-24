@@ -17,7 +17,7 @@ export function CareerEditor({ role }: { role?: CareerOpening }) {
   const requiredFields = getRequiredFields(role);
 
   return (
-    <form action={saveCareer} className="mt-8 max-w-4xl space-y-5 bg-white p-6 sm:p-8">
+    <form action={saveCareer} className="mt-8 max-w-4xl space-y-5 bg-surface p-6 sm:p-8">
       <input type="hidden" name="id" value={role?._id?.toString() || ""} />
       <div className="grid gap-5 sm:grid-cols-2">
         <Field label="Title" name="title" value={role?.title} required />
@@ -42,7 +42,7 @@ export function CareerEditor({ role }: { role?: CareerOpening }) {
         </label>
       </div>
 
-      <section className="border border-charcoal/10 bg-warm p-5">
+      <section className="border border-accent bg-warm p-5">
         <h2 className="text-base font-semibold">Required application fields</h2>
         <div className="mt-4 grid gap-3 sm:grid-cols-2">
           <RequiredField name="required_phone" label="Phone number" checked={requiredFields.phone} />
@@ -56,15 +56,15 @@ export function CareerEditor({ role }: { role?: CareerOpening }) {
       <Area label="Summary" name="summary" value={role?.summary} required />
       <Area label="Responsibilities" name="responsibilities" value={role?.responsibilities} />
       <Area label="Requirements" name="requirements" value={role?.requirements} />
-      <button className="bg-charcoal px-5 py-3 text-sm font-semibold text-white">Save opening</button>
+      <button className="bg-primary px-5 py-3 text-sm font-semibold text-white hover:bg-primary-hover">Save opening</button>
     </form>
   );
 }
 
 function RequiredField({ name, label, checked }: { name: string; label: string; checked: boolean }) {
   return (
-    <label className="flex items-center gap-3 text-sm font-semibold text-charcoal/78">
-      <input type="checkbox" name={name} defaultChecked={checked} className="h-4 w-4 accent-bronze" />
+    <label className="flex items-center gap-3 text-sm font-semibold text-charcoal/85">
+      <input type="checkbox" name={name} defaultChecked={checked} className="h-4 w-4 accent-primary" />
       {label}
     </label>
   );

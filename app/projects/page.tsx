@@ -13,7 +13,7 @@ export default function Page() {
         <div className="mx-auto max-w-[92rem]">
           <SectionHeader eyebrow="Project types" title="Corporate, commercial, residential and execution-led environments." />
           <div className="mt-10 grid gap-5 md:grid-cols-2">
-            {projects.map((project, index) => <SectionReveal key={project.title} delay={index * 0.05} className="h-full"><MotionCard className="group flex h-full flex-col bg-white"><div className="relative aspect-[16/8] overflow-hidden"><ParallaxImage src={project.image} alt={project.title} className="absolute inset-0" strength={10} /></div><div className="p-7"><p className="text-[13px] font-semibold uppercase tracking-[0.16em] text-bronze">0{index + 1}</p><h2 className="mt-3 text-2xl font-semibold">{project.title}</h2><p className="mt-3 max-w-2xl text-base leading-7 text-charcoal/66">{project.text}</p></div></MotionCard></SectionReveal>)}
+            {projects.map((project, index) => <SectionReveal key={project.title} delay={index * 0.05} className="h-full"><MotionCard className="group flex h-full flex-col bg-white"><div className="relative aspect-[16/8] overflow-hidden"><ParallaxImage src={project.image} alt={project.title} className="absolute inset-0" strength={10} /></div><div className="p-7"><p className="text-[13px] font-semibold uppercase tracking-[0.16em] text-bronze">0{index + 1}</p><h2 className="mt-3 text-2xl font-semibold">{project.title}</h2><p className="mt-3 max-w-2xl text-base leading-7 text-charcoal/85">{project.text}</p></div></MotionCard></SectionReveal>)}
           </div>
         </div>
       </section>

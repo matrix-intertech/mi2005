@@ -16,9 +16,9 @@ export function ServicePage({ slug }: { slug: string }) {
           <div>
             <SectionHeader eyebrow="Scope" title={service.scopeHeading} text={`${service.audience} ${service.delivery}`} />
             <div className="mt-9 grid gap-4">
-              {service.details.map((detail, index) => <SectionReveal key={detail} delay={index * 0.05}><MotionCard className="flex gap-4 border-t border-charcoal/12 pt-5"><CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-bronze" /><p className="text-base leading-7 text-charcoal/68">{detail}</p></MotionCard></SectionReveal>)}
+              {service.details.map((detail, index) => <SectionReveal key={detail} delay={index * 0.05}><MotionCard className="flex gap-4 border-t border-charcoal/12 pt-5"><CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-bronze" /><p className="text-base leading-7 text-charcoal/85">{detail}</p></MotionCard></SectionReveal>)}
             </div>
-            <Link href="/contact-us/" className="mt-8 inline-flex items-center gap-2 rounded-sm bg-charcoal px-5 py-3 text-sm font-semibold text-white transition hover:bg-bronze">Discuss {service.title.toLowerCase()} interiors <ArrowRight className="h-4 w-4" /></Link>
+            <Link href="/contact-us/" className="mt-8 inline-flex items-center gap-2 rounded-sm bg-primary px-5 py-3 text-sm font-semibold text-white transition hover:bg-primary-hover">Discuss {service.title.toLowerCase()} interiors <ArrowRight className="h-4 w-4" /></Link>
           </div>
         </div>
       </section>
