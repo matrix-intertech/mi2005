@@ -22,7 +22,7 @@ try {
   await page.evaluate(() => {
     const modal = document.querySelector(".enquiry-success");
     modal.getAnimations().forEach(animation => animation.finish());
-    for (const selector of [".enquiry-success-circle", ".enquiry-success-check", ".enquiry-success-icon"]) {
+    for (const selector of [".enquiry-success-circle", ".enquiry-success-check", ".enquiry-success-ring"]) {
       const animation = modal.querySelector(selector).getAnimations()[0];
       if (!animation) throw new Error(`Missing animation: ${selector}`);
       animation.pause();
@@ -34,28 +34,27 @@ try {
       const circle = modal.querySelector(".enquiry-success-circle");
       const check = modal.querySelector(".enquiry-success-check");
       const icon = modal.querySelector(".enquiry-success-icon");
-      for (const element of [circle, check, icon]) element.getAnimations()[0].currentTime = time;
+      const ring = modal.querySelector(".enquiry-success-ring");
+      for (const element of [circle, check, ring]) element.getAnimations()[0].currentTime = time;
       return new Promise(resolve => requestAnimationFrame(() => resolve({
         circle: parseFloat(getComputedStyle(circle).strokeDashoffset),
         check: parseFloat(getComputedStyle(check).strokeDashoffset),
         opacity: parseFloat(getComputedStyle(check).opacity),
         scale: new DOMMatrix(getComputedStyle(icon).transform).a,
-        iterations: icon.getAnimations()[0].effect.getComputedTiming().iterations,
+        ringOpacity: parseFloat(getComputedStyle(ring).opacity),
+        iterations: ring.getAnimations()[0].effect.getComputedTiming().iterations,
       })));
     }, time);
     if (time === 0) { assert.equal(frame.circle, 100); assert.equal(frame.check, 100); assert.equal(frame.opacity, 0); }
     if (time === 300) { assert.ok(frame.circle > 0 && frame.circle < 100); assert.equal(frame.opacity, 0); }
     if (time === 600) { assert.equal(frame.circle, 0); assert.ok(frame.check > 0 && frame.check < 100); assert.equal(frame.opacity, 1); }
     if (time >= 950) { assert.equal(frame.circle, 0); assert.equal(frame.check, 0); assert.equal(frame.opacity, 1); }
-    assert.equal(frame.iterations, 1);
+    assert.equal(frame.scale, 1);
+    assert.equal(frame.iterations, Infinity);
+    assert.equal(frame.ringOpacity, time < 950 ? 0 : 1);
     await dialog.screenshot({ path: `${output}/${time}ms.png`, animations: "allow" });
     console.log(`PASS ${time}ms ${JSON.stringify(frame)}`);
   }
-  const scale = await page.locator(".enquiry-success-icon").evaluate(icon => {
-    icon.getAnimations()[0].currentTime = 1125;
-    return new Promise(resolve => requestAnimationFrame(() => resolve(new DOMMatrix(getComputedStyle(icon).transform).a)));
-  });
-  assert.ok(scale > 1.08 && scale < 1.10, `bounce midpoint ${scale}`);
   await page.getByRole("button", { name: "Done" }).click();
   await submit();
   const replay = await page.locator(".enquiry-success-check").evaluate(check => {
@@ -63,5 +62,5 @@ try {
     return new Promise(resolve => requestAnimationFrame(() => resolve({ opacity: getComputedStyle(check).opacity, offset: getComputedStyle(check).strokeDashoffset })));
   });
   assert.equal(replay.opacity, "0"); assert.equal(replay.offset, "100px");
-  console.log("PASS bounce midpoint and replay on another successful submission");
+  console.log("PASS stationary icon and replay on another successful submission");
 } finally { await browser.close(); }

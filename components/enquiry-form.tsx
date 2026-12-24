@@ -127,6 +127,7 @@ function EnquirySuccess({ onClose }: { onClose: () => void }) {
         <svg viewBox="0 0 96 96" className="h-24 w-24" fill="none">
           <circle className="enquiry-success-circle" cx="48" cy="48" r="42" transform="rotate(-90 48 48)" stroke="currentColor" strokeWidth="2" pathLength="100" />
           <path className="enquiry-success-check" d="m29 49 13 13 26-29" stroke="currentColor" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" pathLength="100" />
+          <circle className="enquiry-success-ring" cx="48" cy="48" r="46" stroke="currentColor" strokeWidth="2" strokeLinecap="round" pathLength="100" />
         </svg>
       </div>
       <h2 id={titleId} className="mt-6 text-2xl font-semibold leading-tight">Enquiry Submitted Successfully!</h2>
