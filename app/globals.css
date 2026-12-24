@@ -184,3 +184,14 @@ input::placeholder, textarea::placeholder { color: color-mix(in srgb, var(--fore
 .bg-brand-dark :focus-visible, .site-header-layout :focus-visible { outline-color: var(--background); }
 
 .site-header-layout [role="menu"] :focus-visible, .mobile-menu nav :focus-visible { outline-color: var(--primary-ink); }
+
+.enquiry-success[open] { animation: enquiry-success-enter 700ms cubic-bezier(.22, 1, .36, 1) both; }
+.enquiry-success::backdrop { background: rgb(43 43 40 / .55); backdrop-filter: blur(4px); }
+.enquiry-success-circle, .enquiry-success-check { stroke-dasharray: 1; stroke-dashoffset: 1; animation: enquiry-success-draw 700ms ease-out forwards; }
+.enquiry-success-check { animation-delay: 140ms; animation-duration: 560ms; }
+@keyframes enquiry-success-enter { from { opacity: 0; transform: scale(.94); } to { opacity: 1; transform: scale(1); } }
+@keyframes enquiry-success-draw { to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .enquiry-success[open], .enquiry-success-circle, .enquiry-success-check { animation: none; }
+  .enquiry-success-circle, .enquiry-success-check { stroke-dashoffset: 0; }
+}

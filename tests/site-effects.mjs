@@ -79,8 +79,9 @@ try {
   await page.getByLabel("Email", { exact: true }).fill("qa@example.invalid");
   await page.getByLabel("Project brief", { exact: true }).fill("Intercepted browser test; no database write or email.");
   await page.getByRole("button", { name: "Send enquiry" }).click();
-  await page.getByRole("status").filter({ hasText: "Thank you" }).waitFor();
+  await page.getByRole("dialog", { name: "Enquiry Submitted Successfully!" }).waitFor();
   assert.equal(await page.getByLabel("Name", { exact: true }).inputValue(), "");
+  await page.getByRole("button", { name: "Done" }).click();
   console.log("PASS enquiry UI with intercepted API; no SMTP or database writes");
   assert.deepEqual(errors, []);
 
