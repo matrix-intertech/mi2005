@@ -432,8 +432,6 @@
         "/repair-and-maintenance",
         "/residential",
         "/commercial",
-        "/images/matrix/PDF/8.B.GST-Certificate.pdf",
-        "/images/matrix/PDF/8.B.GST-Certificate.pdf",
         "/images/matrix/PDF/MATRIX-INTERTECH-PRIVATE-LIMITED-ISO-14001-final-150106EMS.pdf",
         "/images/matrix/PDF/MATRIX-INTERTECH-PRIVATE-LIMITED-ISO-14001-final-150106EMS.pdf",
         "/images/matrix/PDF/MATRIX-INTERTECH-PRIVATE-LIMITED-ISO-45001-FINAL-COPY-BCI-150107OSHASH-.pdf",
@@ -681,8 +679,6 @@
         "/repair-and-maintenance",
         "/residential",
         "/commercial",
-        "/images/matrix/PDF/8.B.GST-Certificate.pdf",
-        "/images/matrix/PDF/8.B.GST-Certificate.pdf",
         "/images/matrix/PDF/MATRIX-INTERTECH-PRIVATE-LIMITED-ISO-14001-final-150106EMS.pdf",
         "/images/matrix/PDF/MATRIX-INTERTECH-PRIVATE-LIMITED-ISO-14001-final-150106EMS.pdf",
         "/images/matrix/PDF/MATRIX-INTERTECH-PRIVATE-LIMITED-ISO-45001-FINAL-COPY-BCI-150107OSHASH-.pdf",
@@ -2637,7 +2633,6 @@
         "/projects",
         "/career",
         "/contact-us",
-        "/images/matrix/PDF/8.B.GST-Certificate.pdf",
         "/images/matrix/PDF/MATRIX-INTERTECH-PRIVATE-LIMITED-ISO-14001-final-150106EMS.pdf",
         "/images/matrix/PDF/MATRIX-INTERTECH-PRIVATE-LIMITED-ISO-45001-FINAL-COPY-BCI-150107OSHASH-.pdf",
         "/images/matrix/PDF/MATRIX-INTERTECH-PRIVATE-LIMITED-ISO-9001-FINAL-COPY-BCI-150105QMS-.pdf",
@@ -2933,11 +2928,6 @@
     },
     {
       "href": "/commercial",
-      "status": 200,
-      "internal": true
-    },
-    {
-      "href": "/images/matrix/PDF/8.B.GST-Certificate.pdf",
       "status": 200,
       "internal": true
     },

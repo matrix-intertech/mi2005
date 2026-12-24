@@ -26,12 +26,6 @@ const strengths = [
 
 const certifications = [
   {
-    title: "GST Registration Certificate",
-    file: "/images/matrix/PDF/8.B.GST-Certificate.pdf",
-    description: "Registration documentation supporting compliant commercial operations.",
-    type: "PDF",
-  },
-  {
     title: "ISO 14001 Environmental Management",
     file: "/images/matrix/PDF/MATRIX-INTERTECH-PRIVATE-LIMITED-ISO-14001-final-150106EMS.pdf",
     description: "Environmental management certification aligned with responsible project practices.",
@@ -207,7 +201,7 @@ export function AboutPage({ seoPath = "/who-we-are" }: { seoPath?: "/who-we-are"
               inverse
             />
           </div>
-          <div className="mt-10 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {certifications.map((item, index) => (
               <SectionReveal key={item.file} delay={index * 0.05} className="h-full">
                 <article className="flex h-full flex-col border border-white/12 bg-white/6 p-6 transition hover:-translate-y-0.5 hover:border-gold/50 hover:bg-white/9">

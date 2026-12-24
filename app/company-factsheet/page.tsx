@@ -77,11 +77,10 @@ export default function Page() {
         </div>
       </section>
       <section className="bg-warm px-5 py-16 sm:px-6 sm:py-20">
-        <div className="mx-auto grid max-w-[92rem] gap-10 lg:grid-cols-[.85fr_1.15fr]">
-          <SectionHeader eyebrow="Certifications" title="Compliance documents available for review." text="Matrix keeps its company credentials accessible for clients reviewing quality systems, environmental management, safety practices and registration documentation." />
-          <div className="grid gap-4 sm:grid-cols-2">
+        <div className="mx-auto max-w-[92rem]">
+          <SectionHeader eyebrow="Certifications" title="Compliance documents available for review." text="Matrix keeps its company credentials accessible for clients reviewing quality systems, environmental management, and safety practices." />
+          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {[
-              ["GST Registration Certificate", "/images/matrix/PDF/8.B.GST-Certificate.pdf"],
               ["ISO 14001 Environmental Management", "/images/matrix/PDF/MATRIX-INTERTECH-PRIVATE-LIMITED-ISO-14001-final-150106EMS.pdf"],
               ["ISO 45001 Occupational Health and Safety", "/images/matrix/PDF/MATRIX-INTERTECH-PRIVATE-LIMITED-ISO-45001-FINAL-COPY-BCI-150107OSHASH-.pdf"],
               ["ISO 9001 Quality Management", "/images/matrix/PDF/MATRIX-INTERTECH-PRIVATE-LIMITED-ISO-9001-FINAL-COPY-BCI-150105QMS-.pdf"],
